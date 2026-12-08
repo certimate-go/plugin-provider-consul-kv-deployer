@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "consul-kv",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "prefix",
+        "valueType": "text",
+        "labelKey": "plugin.consul-kv.deploy.prefix.label"
+      },
+      {
+        "name": "domain",
+        "valueType": "text",
+        "labelKey": "plugin.consul-kv.deploy.domain.label"
+      },
+      {
+        "name": "fabioMode",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.consul-kv.deploy.fabioMode.label"
+      }
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "plugin.consul-kv.name": "HashiCorp Consul KV",
+  "plugin.consul-kv.description": "在一个事务中将证书文件写入 Consul KV。",
+  "plugin.consul-kv.access.serverUrl.label": "服务器 URL",
+  "plugin.consul-kv.access.token.label": "ACL 令牌",
+  "plugin.consul-kv.access.namespace.label": "命名空间",
+  "plugin.consul-kv.access.allowInsecureConnections.label": "跳过 TLS 证书校验",
+  "plugin.consul-kv.deploy.prefix.label": "键名前缀",
+  "plugin.consul-kv.deploy.domain.label": "证书域名（可选）",
+  "plugin.consul-kv.deploy.fabioMode.label": "使用 Fabio 布局"
+}
