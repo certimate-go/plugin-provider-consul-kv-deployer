@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "consul-kv",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "inputType": "url",
+        "required": true,
+        "labelKey": "plugin.consul-kv.access.serverUrl.label"
+      },
+      {
+        "name": "token",
+        "valueType": "secret",
+        "secret": true,
+        "labelKey": "plugin.consul-kv.access.token.label"
+      },
+      {
+        "name": "namespace",
+        "valueType": "text",
+        "labelKey": "plugin.consul-kv.access.namespace.label"
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "default": false,
+        "labelKey": "plugin.consul-kv.access.allowInsecureConnections.label"
+      }
+    ]
+  }
+}

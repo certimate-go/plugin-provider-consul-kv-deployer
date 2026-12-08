@@ -1,0 +1,11 @@
+{
+  "plugin.consul-kv.name": "HashiCorp Consul KV",
+  "plugin.consul-kv.description": "Publish certificate files to Consul KV in one transaction.",
+  "plugin.consul-kv.access.serverUrl.label": "Server URL",
+  "plugin.consul-kv.access.token.label": "ACL token",
+  "plugin.consul-kv.access.namespace.label": "Namespace",
+  "plugin.consul-kv.access.allowInsecureConnections.label": "Skip TLS certificate verification",
+  "plugin.consul-kv.deploy.prefix.label": "Key prefix",
+  "plugin.consul-kv.deploy.domain.label": "Certificate domain override",
+  "plugin.consul-kv.deploy.fabioMode.label": "Use Fabio layout"
+}
